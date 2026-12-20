@@ -1,4 +1,7 @@
-class Agente():
+from dotenv import load_dotenv as ld
+import os 
+from groq import Groq
+class Agente:
     def __init__(self,api_key:str,modelo:str,prompt:str,tokens_max:int,historial:list,maquina:str,ruta_img:str,conexion:bool):
         self.__api_key=api_key
         self.__modelo=modelo
@@ -14,3 +17,4 @@ class Agente():
         pass
     def enviar_msg(self):
         pass
+        
